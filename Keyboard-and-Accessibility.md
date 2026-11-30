@@ -21,6 +21,13 @@ Press **Alt** to see underlined access keys. Shortcuts for controls inside a tab
 
 After an export or verification, the status line announces the outcome. If an unfinished claim, commentary, or title blocks an action, add or clear that entry and try again. Use the JSON Pointer examples in the claim form to select a specific source value.
 
+## Smaller windows
+
+Resize the desktop window to fit your workspace. If the work area scrolls,
+use its scrollbar or press **Tab** to move to a control and bring it into
+view. **Help (F1)** and the latest status message stay visible while the
+work area scrolls.
+
 ## Windows contrast themes
 
 On Windows 11, go to **Settings > Accessibility > Contrast themes** to
