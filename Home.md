@@ -8,5 +8,6 @@ Build standalone HTML reports from local JSON evidence. Each claim points to a r
 - [Build and verify a report](Build-and-Verify)
 - [Sources and claims](Sources-and-Claims)
 - [Command line](Command-Line)
+- [Keyboard and accessibility](Keyboard-and-Accessibility)
 
 [Source repository and examples](https://github.com/jeremylongworth-source/Narrate) · [Report an issue](https://github.com/jeremylongworth-source/Narrate/issues)
