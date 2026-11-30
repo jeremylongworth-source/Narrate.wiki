@@ -7,4 +7,11 @@
 
 For a new report, start a draft in the evidence folder, add a JSON source and at least one claim per source, and save the definition. Use **Set title** to apply a new title before saving. Review the generated report and the relevance of the source values before sharing it.
 
+## Follow a claim to its source
+
+In the exported HTML, press **Tab** to move between source links and
+**Enter** to follow a link to its entry under **Sources**. The entry lists
+the record ID, payload SHA-256, and validation level. Use your browser's
+Back command to return to the claim section.
+
 [Back to the wiki home](Home)

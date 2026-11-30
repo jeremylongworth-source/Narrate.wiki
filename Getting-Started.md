@@ -20,7 +20,7 @@ dotnet publish desktop/ReportForge.Desktop.csproj -c Release --self-contained fa
 .\desktop\bin\Release\net10.0-windows\publish\ReportForge.Desktop.exe
 ```
 
-Keep the published folder together. Set `REPORTFORGE_PYTHON` to a full Python executable path if Python is outside your PATH.
+Keep the published files together when you move the app to another folder.
 
 ## Check your setup
 
