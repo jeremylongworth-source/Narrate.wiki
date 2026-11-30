@@ -9,4 +9,6 @@ dotnet publish desktop/ReportForge.Desktop.csproj -c Release --self-contained fa
 
 Keep the published folder together. Set `REPORTFORGE_PYTHON` to a full Python executable path if Python is outside your PATH.
 
+In the desktop app, press **F1** and choose **Load example** to open the bundled sample files.
+
 Follow [build and verify a report](Build-and-Verify) to try the bundled example. The [source README](https://github.com/jeremylongworth-source/Narrate#readme) lists tests that run without research archives.
