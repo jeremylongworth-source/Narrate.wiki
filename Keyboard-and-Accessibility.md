@@ -8,6 +8,8 @@ Press **Alt** to see underlined access keys. Shortcuts for controls inside a tab
 
 | Shortcut | Action |
 |---|---|
+| F1 | Open offline Help |
+| F6 | Focus the latest status message |
 | Alt+O | Open a definition |
 | Alt+A | Add a JSON source |
 | Alt+T | Focus the JSON Pointer field |
